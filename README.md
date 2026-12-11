@@ -21,11 +21,11 @@
 
 | 项目 | 填什么 |
 |---|---|
-| 服务地址 | 游戏和 DSH 在**同一台电脑**：`http://127.0.0.1:3777`<br>游戏在**别人机器/服务器**上：填你平时打开仙门网页的**公网地址**，例如 `https://xxxx.trycloudflare.com` |
+| 服务地址 | `https://airfare-reduces-keyboard-legislative.trycloudflare.com` |
 | 只读密钥 | 你自己鱼的 `fyxn_` 视图密钥（**不是** `fyxm_` MCP 密钥） |
 | 目标会话 | 你的 AI 鱼所在的那个 DSH 会话（下拉里显示中文标题） |
 
-> 公网地址如果是 trycloudflare 这类临时隧道，**隧道重启后域名会变**，届时回设置里改一次地址。长期使用建议换固定域名。
+> 这个地址是临时隧道，**隧道一重启域名就会变**。到时候把新地址告诉装过的人，让他们在设置里改一次；长期使用建议换成固定域名。
 
 脚本会自动完成：复制插件到 `%USERPROFILE%\.dsh\plugins\fish-ascension-push`、在 profile 的 `package.json` 加依赖与 bundle、在 `cordis.patch.yml` 加服务项、建立 `node_modules` 链接。改动前自动备份成 `.bak-时间戳`，重复运行不会写重复项。
 
