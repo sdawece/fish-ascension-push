@@ -1,0 +1,3 @@
+- insert:
+    - id: fish-ascension-push
+      name: '@local/fish-ascension-push'
